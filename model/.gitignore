@@ -1,0 +1,8 @@
+weights/*.pth
+!weights/deepfake_mobilenetv3_large_final.pth
+weights/*.pt
+weights/*.onnx
+weights/*.tflite
+
+__pycache__/
+*.pyc
